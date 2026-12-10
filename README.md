@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=15&pause=1200&color=9D8EC7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;React+%E2%80%A2+Node.js+%E2%80%A2+PostgreSQL;Construyendo+experiencias+digitales+elegantes;Colombia+%F0%9F%87%A8%F0%9F%87%B4" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=600&size=15&pause=1200&color=9D8EC7&center=true&vCenter=true&width=600&lines=Ingeniero+de+Software;Python+%E2%80%A2+Soporte+TI+%E2%80%A2+Automatizaci%C3%B3n;Automatizando+procesos+con+c%C3%B3digo;Barranquilla%2C+Colombia+%F0%9F%87%A8%F0%9F%87%B4" alt="Typing SVG" />
 
 </div>
 
@@ -18,21 +18,21 @@
 
 <br/>
 
-🚀 &nbsp; Empecé mi camino con el desarrollo web enfocándome en **React** y **JavaScript** para construir interfaces modernas y dinámicas.
+🐍 &nbsp; Me enfoco en **Python**: scripts, **automatización de procesos**, manejo de excepciones y análisis de datos con **Pandas**.
 
-🔧 &nbsp; Trabajo en **backend** con **Node.js**, **PHP** y arquitectura de **APIs REST** — con autenticación, validaciones y manejo de excepciones.
+🛠️ &nbsp; Tengo experiencia en **soporte TI**: atención de incidencias bajo acuerdos de nivel de servicio (SLA), monitoreo de aplicativos y documentación de soluciones.
 
-🗄️ &nbsp; Manejo bases de datos relacionales con **PostgreSQL** y **MySQL**, desde el modelado hasta las consultas optimizadas.
+⚙️ &nbsp; Me interesa que las tareas repetitivas las haga el código, y que lo automatizado funcione de forma estable.
 
-🔐 &nbsp; Implemento **autenticación JWT**, control de roles y sesiones seguras en mis proyectos fullstack.
+🗄️ &nbsp; Manejo bases de datos relacionales con **PostgreSQL** y **MySQL**, desde el modelado hasta las consultas.
 
-🎨 &nbsp; Diseño experiencias **UX/UI** centradas en el usuario — desde wireframe hasta producción — usando Figma y la suite Adobe.
+🌐 &nbsp; También desarrollo aplicaciones web **full stack** con **React**, **Node.js** y **APIs REST**, con autenticación **JWT** y control de roles.
+
+🎨 &nbsp; Tengo formación en **diseño gráfico** y **UX/UI**, que aplico en interfaces claras para el usuario.
 
 🌱 &nbsp; Siempre aprendiendo nuevas tecnologías y mejores prácticas.
 
-💡 &nbsp; Me gusta resolver problemas reales con código limpio y funcional.
-
-📍 &nbsp; Colombia 🇨🇴
+📍 &nbsp; Barranquilla, Colombia 🇨🇴
 
 <br/>
 
@@ -40,7 +40,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230d0d0d.svg?style=for-the-badge&logo=linkedin&logoColor=9D8EC7)](https://linkedin.com/in/frank-teheran-a765aa399)
 [![Instagram](https://img.shields.io/badge/Instagram-%230d0d0d.svg?style=for-the-badge&logo=instagram&logoColor=9D8EC7)](https://instagram.com/itsfranx.x)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%230d0d0d.svg?style=for-the-badge&logo=firefox&logoColor=9D8EC7)](#)
 
 </td>
 <td valign="top" width="40%" align="center">
@@ -49,9 +48,6 @@
 
 <img src="https://github.com/FranXTeheran/FranXTeheran/raw/main/aboutme2.gif" width="320px" />
 
-<br/>
-
-![Visitor Count](https://komarev.com/ghpvc/?username=FranXTeheran&color=9D8EC7&style=for-the-badge&label=Visitas+al+perfil)
 
 </td>
 </tr>
@@ -69,19 +65,32 @@
 
 <br/>
 
+![Python](https://img.shields.io/badge/Python-%23111111.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-%23111111.svg?style=for-the-badge&logo=selenium&logoColor=43B02A)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-%230d0d0d.svg?style=for-the-badge)
+
+<br/>
+
+### ✦ &nbsp; Soporte y operación
+
+<br/>
+
+![Soporte TI](https://img.shields.io/badge/Soporte%20TI-%230d0d0d.svg?style=for-the-badge&logo=windowsterminal&logoColor=9D8EC7)
+![Incidencias](https://img.shields.io/badge/Gesti%C3%B3n%20de%20incidencias%20%28SLA%29-%230d0d0d.svg?style=for-the-badge&logo=checkmarx&logoColor=9D8EC7)
+![Oracle Cloud](https://img.shields.io/badge/Oracle%20Cloud%20%28OCI%29-%23C74634.svg?style=for-the-badge&logo=oracle&logoColor=white)
+
+<br/>
+
+### ✦ &nbsp; Desarrollo web
+
+<br/>
+
 ![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![Node.js](https://img.shields.io/badge/Node.js-%23111111.svg?style=for-the-badge&logo=node.js&logoColor=6DA55F)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-
-<br/>
-
-### ✦ &nbsp; También trabajo con
-
-<br/>
-
 ![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-%23111111.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![MySQL](https://img.shields.io/badge/MySQL-%2300758f.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
